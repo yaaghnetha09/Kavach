@@ -49,6 +49,13 @@ The app needs no network, API keys or packages.
 | `Kavach/Engine` | The street graph, the K-Means risk model and the router |
 | `Kavach/Model` | App state, the trip monitor and the starting data |
 | `Kavach/UI` | SwiftUI screens and the offline map, drawn with Canvas |
+| `KavachTests` | Unit tests for the engine and the app logic |
+
+## Tests
+
+`KavachTests` has 226 unit tests. They cover the geometry helpers, the street graph, the K-Means risk model, the router, the trip monitor, check ins and SOS, the fake call and shake detector, community reports, the assistant and the formatting helpers.
+
+Run them in Xcode with Product > Test on the `Kavach` scheme.
 
 ## Current state
 
@@ -57,3 +64,7 @@ This build is a working prototype.
 - **Runs on the phone:** route scoring, the risk model, the off route and stop rules, and the map update.
 - **Simulated:** the map is a generated city, not live map data. Sign in, messages to contacts, the microphone, the motion sensor signal and phone calls are stand-ins.
 - **Fast clock:** trips play at 20 times real speed. The "Test detour" and "Test stop" buttons on the trip screen trigger the alerts.
+
+## License
+
+Released under the MIT License. See [LICENSE.md](LICENSE.md).
